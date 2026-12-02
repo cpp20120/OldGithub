@@ -29,4 +29,4 @@ What new i learned:
 
 
 
-Self written noise generation was deleted on stady of debugging due to very slow generation(due to my crooked hands)
+Self written noise generation was deleted on stady of debugging due to very slow generation
